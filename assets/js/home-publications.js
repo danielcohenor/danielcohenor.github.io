@@ -42,7 +42,8 @@ if (homePublicationList && Array.isArray(window.PUBLICATIONS)) {
   "ACEdit: Stable Multi-Turn Image Editing via Asymmetric Conditioning",
   "Learning to Read the Contextual Tokens in Diffusion Transformers",
   "Token-to-Token Alignment of Text Embeddings for Semantic Blending",
-  "Abstraction in Style: Beyond Texture and Color"
+  "Abstraction in Style: Beyond Texture and Color",
+  "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows"
 ];
   const featured = featuredTitles.map((title) => available.find((item) => item.title === title)).filter(Boolean);
   const remaining = available.filter((item) => !featuredTitles.includes(item.title) && item.venue !== 'Preprint' && !item.title.startsWith('Analysis-by-Proxy:'));
