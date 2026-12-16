@@ -25,6 +25,7 @@ function publicationLink(publication) {
 }
 
 function usesAuthorThumbnail(publication) {
+  if (publication.arxiv === '2612.06302') return true;
   if (/author-daniel-dynamic-typography\.gif$/i.test(publication.image || '')) return false;
   return /\/(?:archive\/|author-|priority-|project-|or-)/.test(publication.image || '');
 }
