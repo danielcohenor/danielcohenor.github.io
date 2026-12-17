@@ -179,6 +179,14 @@ if (Array.isArray(window.PUBLICATIONS)) {
       return { ...enriched, image: images.get(normalizeTitle(item.title)) || item.image };
     })
     .sort(comparePublications);
+
+  // Start the third five-column desktop row of 2026 with Soundwich.
+  const soundwich = publications.findIndex(item => item.arxiv === '2610.00691');
+  if (soundwich >= 0) {
+    const first = publications.findIndex(item => item.year === 2026);
+    publications.splice(first + 10, 0, publications.splice(soundwich, 1)[0]);
+  }
+
   renderFilters();
   renderPublications();
 } else {
